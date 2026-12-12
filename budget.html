@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="設定今日預算，挑選喜歡的咖啡與甜點，搭配專屬的咖啡時光。">
+  <title>預算配對 | 蓁人咖啡館 ZHEN REN COFFEE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="budget-page">
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="蓁人咖啡館首頁"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html"><span>01</span>HOME 首頁</a><a class="nav-link" href="about.html"><span>02</span>ABOUT 品牌故事</a>
+        <a class="nav-link" href="coffee.html"><span>03</span>COFFEE 咖啡飲品</a><a class="nav-link" href="dessert.html"><span>04</span>DESSERT 甜點輕食</a>
+        <a class="nav-link" href="brewing.html"><span>05</span>BREWING 咖啡製作</a><a class="nav-link" href="flavor.html"><span>06</span>FLAVOR 風味探索</a>
+        <a class="nav-link is-active" href="budget.html" aria-current="page"><span>07</span>BUDGET 預算配對</a><a class="nav-link" href="contact.html"><span>08</span>CONTACT 聯絡我們</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="catalog-hero budget-hero" aria-labelledby="budget-hero-title">
+      <div class="catalog-hero-shade"></div>
+      <div class="catalog-hero-copy intro-timeline"><p class="eyebrow timeline-item">COFFEE BUDGET MATCH</p><h1 class="timeline-item" id="budget-hero-title">用喜歡的預算，<br><em>搭配美好的咖啡時光</em></h1><p class="timeline-item">選一杯咖啡，再搭配一份甜點，找到最適合今天的美好組合。</p></div>
+      <span class="catalog-hero-note" aria-hidden="true">A LITTLE JOY, JUST FOR TODAY</span>
+    </section>
+
+    <section class="budget-setting-section section" aria-labelledby="budget-setting-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">YOUR MOMENT, YOUR BUDGET</p><h2 id="budget-setting-title">今天想花多少，享受咖啡時光？</h2><p class="catalog-intro">先設定今天的預算，再挑選喜歡的咖啡與甜點，讓每一次搭配都剛剛好。</p></div>
+        <div class="budget-settings reveal">
+          <div class="budget-input-area">
+            <label for="budget-amount">設定預算 <span>（NT$50–NT$5,000）</span></label>
+            <div class="budget-input-wrap"><span aria-hidden="true">NT$</span><input id="budget-amount" data-budget-input type="number" min="50" max="5000" step="1" value="300" inputmode="numeric" aria-describedby="budget-input-message"></div>
+            <p class="budget-input-message" id="budget-input-message" data-budget-input-message role="status" aria-live="polite">預算至少 NT$50，最高 NT$5,000。</p>
+          </div>
+          <div class="budget-presets" role="group" aria-label="預算快捷選擇">
+            <span>快速選擇</span>
+            <div data-budget-presets>
+              <button type="button" class="budget-preset" data-budget-value="150">NT$150</button><button type="button" class="budget-preset" data-budget-value="200">NT$200</button><button type="button" class="budget-preset" data-budget-value="250">NT$250</button><button type="button" class="budget-preset is-selected" data-budget-value="300" aria-pressed="true">NT$300</button><button type="button" class="budget-preset" data-budget-value="400">NT$400</button><button type="button" class="budget-preset" data-budget-value="500">NT$500</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="budget-workbench-section section" aria-labelledby="budget-workbench-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">YOUR COFFEE MOMENT</p><h2 id="budget-workbench-title">挑選喜歡的咖啡與甜點</h2><p class="catalog-intro">點擊加入，或將商品卡拖曳到右側搭配區。手機也能直接點擊完成搭配。</p></div>
+        <div class="budget-workbench">
+          <div class="budget-product-area">
+            <div class="budget-toolbar">
+              <div class="budget-product-tabs" role="group" aria-label="商品種類篩選" data-budget-kind-filter>
+                <button type="button" class="filter-button is-selected" data-kind="all" aria-pressed="true">全部商品</button>
+                <button type="button" class="filter-button" data-kind="coffee" aria-pressed="false">咖啡飲品</button>
+                <button type="button" class="filter-button" data-kind="dessert" aria-pressed="false">甜點輕食</button>
+              </div>
+              <p data-budget-product-status role="status" aria-live="polite">共 16 款示意商品</p>
+            </div>
+            <div class="budget-product-grid" data-budget-products aria-label="可加入搭配的商品"></div>
+            <p class="sample-note">商品名稱、價格與圖片沿用咖啡飲品及甜點頁示意資料，非實際購物或訂購功能。</p>
+          </div>
+
+          <aside class="budget-summary" data-drop-zone aria-labelledby="budget-summary-title">
+            <p class="eyebrow">BUILD YOUR PAIRING</p>
+            <h2 id="budget-summary-title" data-budget-summary-title tabindex="-1">把喜歡的商品放進今天的搭配</h2>
+            <p class="drop-hint" data-drop-hint>拖曳商品到這裡，或使用商品卡上的「加入」按鈕。</p>
+            <div class="budget-history-controls">
+              <button type="button" class="button button-outline" data-budget-undo disabled aria-label="撤銷上一個搭配操作">↶ 撤銷</button>
+              <button type="button" class="button button-outline" data-budget-redo disabled aria-label="重做已撤銷的搭配操作">↷ 重做</button>
+            </div>
+            <div class="selection-groups" data-selection-items aria-live="polite" aria-relevant="additions removals text"></div>
+            <div class="selection-empty" data-selection-empty>
+              <span class="empty-cup" aria-hidden="true"><svg viewBox="0 0 80 80"><path d="M19 30h39v23a17 17 0 0 1-17 17h-5a17 17 0 0 1-17-17V30Z"/><path d="M58 36h5a9 9 0 0 1 0 18h-6M27 21c-4-5 4-6 0-11m14 11c-4-5 4-6 0-11m14 11c-4-5 4-6 0-11"/></svg></span>
+              <p>今天還沒有選擇商品，挑一杯喜歡的咖啡開始吧！</p>
+            </div>
+            <div class="budget-totals">
+              <div><span>商品總額</span><strong data-budget-total>NT$0</strong></div>
+              <div><span>目前預算</span><strong data-current-budget>NT$300</strong></div>
+              <div class="budget-difference" data-budget-difference-row><span data-budget-difference-label>剩餘預算</span><strong data-budget-difference>NT$300</strong></div>
+              <div class="budget-progress-track" role="progressbar" aria-label="預算使用比例" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-budget-progress><span data-budget-progress-bar></span></div>
+              <p class="budget-usage-copy" data-budget-usage>預算使用 0%</p>
+            </div>
+            <div class="budget-result-message" data-budget-result role="status" aria-live="polite">先挑選喜歡的商品，開始規劃今天的咖啡時光。</div>
+            <div class="budget-actions">
+              <button type="button" class="button button-outline" data-budget-clear>清空搭配</button>
+              <button type="button" class="button button-outline" data-budget-copy>複製搭配摘要</button>
+              <button type="button" class="button button-primary" data-budget-restart>重新開始</button>
+            </div>
+            <div class="manual-copy-fallback" data-copy-fallback hidden>
+              <label for="manual-copy-text">瀏覽器未能自動複製，請手動選取以下文字並複製：</label>
+              <textarea id="manual-copy-text" data-copy-text readonly rows="8"></textarea>
+              <button type="button" class="detail-button" data-copy-fallback-close>關閉</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="budget-inspiration-section section" aria-labelledby="budget-inspiration-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">A LITTLE PAIRING INSPIRATION</p><h2 id="budget-inspiration-title">不知道怎麼搭配？讓我們給你一點靈感</h2><p class="catalog-intro">以下為示意搭配，不代表實際優惠或促銷活動。</p></div>
+        <div class="budget-suggestions" data-budget-suggestions></div>
+      </div>
+    </section>
+
+    <section class="visit-section"><div class="container visit-inner reveal"><p class="eyebrow">SLOW DOWN, FIND YOUR MOMENT</p><h2>每一份搭配，都為日常添一點溫柔。</h2><p>探索完整咖啡與甜點選擇，找到今天喜歡的味道。</p><a class="button button-light" href="coffee.html">看看咖啡飲品 <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a><p>一杯咖啡，一段慢下來的時光。</p><address>店址、電話與營業資訊待更新</address></div>
+    <div class="footer-nav"><p>EXPLORE</p><a href="index.html">01 首頁</a><a href="about.html">02 品牌故事</a><a href="coffee.html">03 咖啡飲品</a><a href="dessert.html">04 甜點輕食</a><a href="brewing.html">05 咖啡製作</a><a href="flavor.html">06 風味探索</a><a href="budget.html">07 預算配對</a><a href="contact.html">08 聯絡我們</a></div>
+    <div class="footer-social"><p>FOLLOW</p><button type="button" data-social>Instagram（示意）</button><button type="button" data-social>Facebook（示意）</button><button type="button" data-social>LINE（示意）</button></div>
+  </div><div class="container footer-bottom"><span>Copyright © 2026 ZHEN REN COFFEE</span><span>自然．品質．手作</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast><span data-toast-message>操作完成</span></div>
+  <script src="script.js"></script>
+</body>
+</html>

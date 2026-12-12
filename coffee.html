@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="探索蓁人咖啡館的義式咖啡、牛奶咖啡、手沖與冰飲咖啡。">
+  <title>咖啡飲品 | 蓁人咖啡館 ZHEN REN COFFEE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="catalog-page coffee-page">
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="蓁人咖啡館首頁"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html"><span>01</span>HOME 首頁</a><a class="nav-link" href="about.html"><span>02</span>ABOUT 品牌故事</a>
+        <a class="nav-link is-active" href="coffee.html" aria-current="page"><span>03</span>COFFEE 咖啡飲品</a><a class="nav-link" href="dessert.html"><span>04</span>DESSERT 甜點輕食</a>
+        <a class="nav-link" href="brewing.html"><span>05</span>BREWING 咖啡製作</a><a class="nav-link" href="flavor.html"><span>06</span>FLAVOR 風味探索</a><a class="nav-link" href="budget.html"><span>07</span>BUDGET 預算配對</a><a class="nav-link" href="contact.html"><span>08</span>CONTACT 聯絡我們</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="catalog-hero coffee-catalog-hero" aria-labelledby="catalog-title">
+      <div class="catalog-hero-shade"></div>
+      <div class="catalog-hero-copy intro-timeline"><p class="eyebrow timeline-item">OUR COFFEE COLLECTION</p><h1 class="timeline-item" id="catalog-title">找到屬於你的<br><em>咖啡時光</em></h1><p class="timeline-item">從濃郁義式到清爽手沖，每一杯咖啡，都有自己的風味故事。</p></div>
+      <span class="catalog-hero-note" aria-hidden="true">BEAN TO CUP · MADE WITH CARE</span>
+    </section>
+    <section class="catalog-section section" aria-labelledby="coffee-heading">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">A CUP FOR EVERY MOMENT</p><h2 id="coffee-heading">探索咖啡</h2><p class="catalog-intro">從喜歡的香氣開始，找到今天剛剛好的風味。</p></div>
+        <div class="filter-controls" role="group" aria-label="咖啡商品分類" data-filter-group>
+          <button type="button" class="filter-button is-selected" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" class="filter-button" data-filter="espresso" aria-pressed="false">義式咖啡</button>
+          <button type="button" class="filter-button" data-filter="milk-coffee" aria-pressed="false">牛奶咖啡</button>
+          <button type="button" class="filter-button" data-filter="pour-over" aria-pressed="false">手沖咖啡</button>
+          <button type="button" class="filter-button" data-filter="iced-coffee" aria-pressed="false">冰飲咖啡</button>
+        </div>
+        <p class="filter-status" data-filter-status role="status" aria-live="polite">顯示全部 8 款咖啡</p>
+        <div class="catalog-grid" data-catalog-grid>
+          <article class="catalog-card reveal" data-category="espresso"><div class="catalog-card-image"><img src="images/coffee/americano.jpg" alt="經典美式咖啡示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">義式咖啡</span><h3>經典美式</h3><p>以濃縮咖啡加入熱水，呈現乾淨而純粹的咖啡風味。</p><div class="catalog-card-bottom"><strong>NT$110</strong><button class="detail-button" type="button" data-product="classic-americano" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="espresso"><div class="catalog-card-image"><img src="images/coffee/coffee.jpg" alt="濃縮咖啡與手沖器具示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">義式咖啡</span><h3>濃縮咖啡</h3><p>短萃取的濃縮精華，帶來集中而飽滿的香氣。</p><div class="catalog-card-bottom"><strong>NT$90</strong><button class="detail-button" type="button" data-product="espresso" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="milk-coffee"><div class="catalog-card-image"><img src="images/coffee/latte.jpg" alt="暖心拿鐵咖啡示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">牛奶咖啡</span><h3>暖心拿鐵</h3><p>濃縮咖啡融合綿密牛奶，帶來柔和溫暖的口感。</p><div class="catalog-card-bottom"><strong>NT$130</strong><button class="detail-button" type="button" data-product="latte" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="milk-coffee"><div class="catalog-card-image"><img src="images/coffee/macchiato.jpg" alt="焦糖瑪奇朵咖啡示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">牛奶咖啡</span><h3>焦糖瑪奇朵</h3><p>香醇咖啡搭配牛奶與焦糖香氣，甜而不膩。</p><div class="catalog-card-bottom"><strong>NT$150</strong><button class="detail-button" type="button" data-product="caramel-macchiato" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="pour-over"><div class="catalog-card-image"><img src="images/coffee/pour-over.jpg" alt="莊園手沖咖啡沖煮示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">手沖咖啡</span><h3>莊園手沖咖啡</h3><p>以手沖方式細緻萃取，呈現咖啡豆獨特的產地風味。</p><div class="catalog-card-bottom"><strong>NT$160</strong><button class="detail-button" type="button" data-product="estate-pour-over" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="iced-coffee"><div class="catalog-card-image"><img src="images/coffee/americano.jpg" alt="花果冷萃咖啡示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">冰飲咖啡</span><h3>花果冷萃</h3><p>低溫長時間萃取，口感清爽，帶有自然花果香氣。</p><div class="catalog-card-bottom"><strong>NT$150</strong><button class="detail-button" type="button" data-product="flower-cold-brew" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="iced-coffee"><div class="catalog-card-image"><img src="images/coffee/latte.jpg" alt="冰拿鐵咖啡示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">冰飲咖啡</span><h3>冰拿鐵</h3><p>濃縮咖啡與冰牛奶交融，呈現清涼而平衡的口感。</p><div class="catalog-card-bottom"><strong>NT$140</strong><button class="detail-button" type="button" data-product="iced-latte" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+          <article class="catalog-card reveal" data-category="milk-coffee"><div class="catalog-card-image"><img src="images/coffee/latte.jpg" alt="榛果風味拿鐵示意照片" loading="lazy"></div><div class="catalog-card-body"><span class="category-label">牛奶咖啡</span><h3>榛果風味拿鐵</h3><p>咖啡與柔和榛果香氣融合，帶來溫暖的堅果風味。</p><div class="catalog-card-bottom"><strong>NT$150</strong><button class="detail-button" type="button" data-product="hazelnut-latte" aria-haspopup="dialog">查看詳情 <span aria-hidden="true">→</span></button></div></div></article>
+        </div>
+        <p class="catalog-empty" data-catalog-empty hidden>此分類目前沒有商品，請選擇其他分類。</p>
+        <p class="sample-note">商品名稱、風味與價格皆為網站示意資料，實際品項以店內供應為準。</p>
+      </div>
+    </section>
+    <section class="coffee-story-section section"><div class="container catalog-story-grid reveal">
+      <div class="catalog-story-copy"><p class="eyebrow">A MOMENT IN EVERY CUP</p><h2>每一杯，<br>都值得細細品味</h2><p>我們相信，咖啡不只是日常飲品，更是一段值得細細品味的時光。從咖啡豆的選擇，到每一次細心萃取，希望讓每一杯咖啡，都能帶來剛剛好的溫暖。</p><a class="arrow-link" href="about.html">認識我們的理念 <span aria-hidden="true">→</span></a></div>
+      <img src="images/coffee/pour-over.jpg" alt="手沖咖啡器具在柔和光線下沖煮咖啡" loading="lazy">
+    </div></section>
+    <section class="visit-section"><div class="container visit-inner reveal"><p class="eyebrow">YOUR DAILY COFFEE</p><h2>今天，想喝哪一杯？</h2><p>放慢腳步，選一杯喜歡的咖啡，讓日常多一點溫柔。</p><a class="button button-light" href="about.html">認識我們 <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a><p>一杯咖啡，一段慢下來的時光。</p><address>店址、電話與營業資訊待更新</address></div>
+    <div class="footer-nav"><p>EXPLORE</p><a href="index.html">01 首頁</a><a href="about.html">02 品牌故事</a><a href="coffee.html">03 咖啡飲品</a><a href="dessert.html">04 甜點輕食</a><a href="brewing.html">05 咖啡製作</a><a href="flavor.html">06 風味探索</a><a href="budget.html">07 預算配對</a><a href="contact.html">08 聯絡我們</a></div>    <div class="footer-social"><p>FOLLOW</p><button type="button" data-social>Instagram（示意）</button><button type="button" data-social>Facebook（示意）</button><button type="button" data-social>LINE（示意）</button></div>
+  </div><div class="container footer-bottom"><span>Copyright © 2026 ZHEN REN COFFEE</span><span>自然．品質．手作</span></div></footer>
+  <dialog class="product-dialog" data-product-dialog aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="關閉商品詳情">×</button>
+    <div class="dialog-layout"><img data-dialog-image src="images/coffee/coffee.jpg" alt=""><div><p class="eyebrow" data-dialog-category></p><h2 id="dialog-title" data-dialog-title></h2><p class="dialog-price" data-dialog-price></p><p id="dialog-description" data-dialog-description></p><div class="dialog-tags" data-dialog-tags></div></div></div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast><span data-toast-message>此頁面正在準備中</span></div>
+  <script src="script.js"></script>
+</body>
+</html>

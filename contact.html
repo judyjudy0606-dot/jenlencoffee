@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="與蓁人咖啡館保持聯繫，了解品牌資訊並體驗展示用聯絡表單。">
+  <title>聯絡我們 | 蓁人咖啡館 ZHEN REN COFFEE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="蓁人咖啡館首頁"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html"><span>01</span>HOME 首頁</a><a class="nav-link" href="about.html"><span>02</span>ABOUT 品牌故事</a>
+        <a class="nav-link" href="coffee.html"><span>03</span>COFFEE 咖啡飲品</a><a class="nav-link" href="dessert.html"><span>04</span>DESSERT 甜點輕食</a>
+        <a class="nav-link" href="brewing.html"><span>05</span>BREWING 咖啡製作</a><a class="nav-link" href="flavor.html"><span>06</span>FLAVOR 風味探索</a>
+        <a class="nav-link" href="budget.html"><span>07</span>BUDGET 預算配對</a><a class="nav-link is-active" href="contact.html" aria-current="page"><span>08</span>CONTACT 聯絡我們</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="catalog-hero contact-hero" aria-labelledby="contact-hero-title">
+      <div class="catalog-hero-shade"></div>
+      <div class="catalog-hero-copy intro-timeline"><p class="eyebrow timeline-item">GET IN TOUCH</p><h1 class="timeline-item" id="contact-hero-title">期待與你，<br><em>在咖啡香裡相遇</em></h1><p class="timeline-item">無論是對咖啡的好奇，還是想與我們分享的故事，都歡迎與我們聯繫。</p></div>
+      <span class="catalog-hero-note" aria-hidden="true">A WARM HELLO FROM ZHEN REN</span>
+    </section>
+
+    <section class="contact-info-section section" aria-labelledby="contact-info-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">SAY HELLO</p><h2 id="contact-info-title">與我們保持聯繫</h2><p class="catalog-intro">有任何問題、合作想法，或想了解更多咖啡資訊，都歡迎透過以下方式與我們聯絡。</p></div>
+        <div class="contact-info-grid">
+          <article class="contact-info-card reveal"><span class="contact-info-icon" aria-hidden="true">⌖</span><h3>地址</h3><p>店址資訊待更新</p><small>示意資訊，正式資料待公告</small></article>
+          <article class="contact-info-card reveal"><span class="contact-info-icon" aria-hidden="true">✆</span><h3>電話</h3><p>聯絡電話待更新</p><small>示意資訊，正式資料待公告</small></article>
+          <article class="contact-info-card reveal"><span class="contact-info-icon" aria-hidden="true">✉</span><h3>電子郵件</h3><p>電子郵件待更新</p><small>示意資訊，正式資料待公告</small></article>
+          <article class="contact-info-card reveal"><span class="contact-info-icon" aria-hidden="true">◷</span><h3>營業時間</h3><p>營業時間待公告</p><small>示意資訊，正式資料待公告</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-form-section section" aria-labelledby="contact-form-title">
+      <div class="container contact-form-layout">
+        <div class="contact-form-intro reveal"><p class="eyebrow">A NOTE TO US</p><h2 id="contact-form-title">寫一封信給我們</h2><p>如果有任何想說的話，歡迎留下訊息，我們期待收到你的分享。</p><p class="contact-demo-note">這是網站展示表單，目前尚未連接實際客服系統，訊息不會被真正送出。</p></div>
+        <div class="contact-form-panel reveal">
+          <form data-contact-form novalidate>
+            <div class="form-field"><label for="contact-name">姓名 <span aria-hidden="true">*</span></label><input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error"><small class="field-error" id="contact-name-error" data-error-for="name"></small></div>
+            <div class="form-field"><label for="contact-email">電子郵件 <span aria-hidden="true">*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error"><small class="field-error" id="contact-email-error" data-error-for="email"></small></div>
+            <div class="form-field"><label for="contact-topic">聯絡主題 <span aria-hidden="true">*</span></label><select id="contact-topic" name="topic" required aria-describedby="contact-topic-error"><option value="">請選擇聯絡主題</option><option value="一般詢問">一般詢問</option><option value="咖啡商品問題">咖啡商品問題</option><option value="合作洽詢">合作洽詢</option><option value="品牌相關">品牌相關</option><option value="其他">其他</option></select><small class="field-error" id="contact-topic-error" data-error-for="topic"></small></div>
+            <div class="form-field"><label for="contact-message">訊息內容 <span aria-hidden="true">*</span></label><textarea id="contact-message" name="message" rows="6" minlength="10" maxlength="1000" required aria-describedby="contact-message-error contact-message-count"></textarea><div class="textarea-meta"><small class="field-error" id="contact-message-error" data-error-for="message"></small><small id="contact-message-count"><span data-message-count>0</span> / 1000 字（至少 10 字）</small></div></div>
+            <div class="form-consent"><input id="contact-consent" name="consent" type="checkbox" required aria-describedby="contact-consent-error"><label for="contact-consent">我了解此表單目前為網站展示功能，送出內容不會傳送至實際客服系統。</label><small class="field-error" id="contact-consent-error" data-error-for="consent"></small></div>
+            <p class="form-feedback" data-contact-feedback role="status" aria-live="polite"></p>
+            <button type="submit" class="button button-primary">送出訊息 <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="contact-success" data-contact-success hidden tabindex="-1" aria-labelledby="contact-success-title">
+            <span aria-hidden="true">✓</span><h3 id="contact-success-title">謝謝你的來信</h3><p>表單展示流程已完成。此網站目前尚未連接實際客服系統，因此內容並未真正送出。</p><button type="button" class="button button-outline" data-contact-reset>重新填寫</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-map-section section" aria-labelledby="contact-map-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">FIND OUR CORNER</p><h2 id="contact-map-title">在咖啡香中，找到我們</h2><p class="catalog-intro">期待未來能在一個舒服的角落，與你分享一杯好咖啡。</p></div>
+        <div class="map-placeholder reveal" role="img" aria-label="地圖展示佔位插圖，店址資訊待更新">
+          <svg class="map-lines" viewBox="0 0 1000 340" aria-hidden="true"><path d="M-20 76 160 110 275 45 430 95 560 34 715 82 870 30 1020 74M-30 215 145 180 260 245 415 185 555 255 700 190 840 240 1020 178M90 -10 130 90 100 180 155 350M335 -10 300 88 360 180 320 350M600 -10 650 88 595 185 650 350M830 -10 785 95 850 190 800 350"/></svg>
+          <span class="map-pin" aria-hidden="true">⌖</span><strong>店址資訊待更新</strong><small>此區預留未來嵌入正式地圖的位置</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-faq-section section" aria-labelledby="contact-faq-title">
+      <div class="container contact-faq-layout">
+        <div class="contact-faq-intro reveal"><p class="eyebrow">GOOD TO KNOW</p><h2 id="contact-faq-title">也許你想知道</h2><p>關於咖啡、商品與網站服務的常見問題。</p></div>
+        <div class="faq-list" data-faq-list>
+          <details class="faq-item"><summary aria-expanded="false"><span>咖啡豆可以依照喜好推薦嗎？</span><span class="faq-indicator" aria-hidden="true">＋</span></summary><div class="faq-answer"><p>當然可以。你可以先透過網站的風味探索功能了解自己的喜好，再依照喜歡的風味選擇咖啡。</p></div></details>
+          <details class="faq-item"><summary aria-expanded="false"><span>網站上的商品與價格都是真實資訊嗎？</span><span class="faq-indicator" aria-hidden="true">＋</span></summary><div class="faq-answer"><p>目前網站商品與價格主要作為展示示意，實際品項與價格資訊仍以正式公告為準。</p></div></details>
+          <details class="faq-item"><summary aria-expanded="false"><span>可以進行線上訂購嗎？</span><span class="faq-indicator" aria-hidden="true">＋</span></summary><div class="faq-answer"><p>目前網站提供品牌與商品展示功能，尚未開放線上訂購與付款服務。</p></div></details>
+          <details class="faq-item"><summary aria-expanded="false"><span>可以進行品牌或商業合作嗎？</span><span class="faq-indicator" aria-hidden="true">＋</span></summary><div class="faq-answer"><p>歡迎透過聯絡表單留下合作想法，正式營運後可進一步提供相關聯絡資訊。</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section"><div class="container visit-inner reveal"><p class="eyebrow">UNTIL WE MEET</p><h2>期待下一次的咖啡相遇</h2><p>讓我們一起在日常裡，留下一段溫暖而美好的咖啡時光。</p><a class="button button-light" href="index.html">回到首頁 <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a><p>一杯咖啡，一段慢下來的時光。</p><address>店址、電話與營業資訊待更新</address></div>
+    <div class="footer-nav"><p>EXPLORE</p><a href="index.html">01 首頁</a><a href="about.html">02 品牌故事</a><a href="coffee.html">03 咖啡飲品</a><a href="dessert.html">04 甜點輕食</a><a href="brewing.html">05 咖啡製作</a><a href="flavor.html">06 風味探索</a><a href="budget.html">07 預算配對</a><a href="contact.html">08 聯絡我們</a></div>
+    <div class="footer-social"><p>FOLLOW</p><button type="button" data-social>Instagram（示意）</button><button type="button" data-social>Facebook（示意）</button><button type="button" data-social>LINE（示意）</button></div>
+  </div><div class="container footer-bottom"><span>Copyright © 2026 ZHEN REN COFFEE</span><span>自然．品質．手作</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast><span data-toast-message>操作完成</span></div>
+  <script src="script.js"></script>
+</body>
+</html>

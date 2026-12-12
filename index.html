@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="蓁人咖啡館以自然、品質與手作精神，為每一天留下一段慢下來的咖啡時光。"
+    />
+    <title>蓁人咖啡館 | ZHEN REN COFFEE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="home-page">
+    <a class="skip-link" href="#main-content">跳到主要內容</a>
+    <div class="reading-progress" aria-hidden="true">
+      <span data-progress></span>
+    </div>
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="蓁人咖啡館首頁">
+          <span class="brand-mark" aria-hidden="true"
+            ><svg class="brand-svg" viewBox="0 0 44 44">
+              <path
+                d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"
+              />
+              <path
+                d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"
+              /></svg
+          ></span>
+          <span class="brand-copy"
+            ><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span
+          >
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="開啟導覽選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="primary-nav" aria-label="主要導覽">
+          <a class="nav-link is-active" href="index.html" aria-current="page"
+            ><span>01</span>HOME 首頁</a
+          >
+          <a class="nav-link" href="about.html"
+            ><span>02</span>ABOUT 品牌故事</a
+          >
+          <a class="nav-link" href="coffee.html"
+            ><span>03</span>COFFEE 咖啡飲品</a
+          >
+          <a class="nav-link" href="dessert.html"
+            ><span>04</span>DESSERT 甜點輕食</a
+          >
+          <a class="nav-link" href="brewing.html"
+            ><span>05</span>BREWING 咖啡製作</a
+          >
+          <a class="nav-link" href="flavor.html"
+            ><span>06</span>FLAVOR 風味探索</a
+          >
+          <a class="nav-link" href="budget.html"
+            ><span>07</span>BUDGET 預算配對</a
+          >
+          <a class="nav-link" href="contact.html"
+            ><span>08</span>CONTACT 聯絡我們</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div
+          class="hero-media"
+          role="img"
+          aria-label="木桌上的咖啡與自然光"
+        ></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content intro-timeline">
+          <p class="eyebrow timeline-item">WELCOME TO ZHEN REN COFFEE</p>
+          <h1 class="timeline-item" id="hero-title">
+            一杯咖啡，<br /><em>一段慢下來的時光。</em>
+          </h1>
+          <p class="hero-description timeline-item">
+            在忙碌的日常裡，為自己留下一點時間。<br />讓咖啡香氣陪伴生活，感受自然、溫暖與美好。
+          </p>
+          <div class="hero-actions timeline-item">
+            <a class="button button-primary" href="coffee.html"
+              >探索咖啡 <span aria-hidden="true">→</span></a
+            ><a class="button button-cream" href="about.html"
+              >認識品牌 <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="intro-section section" id="philosophy">
+        <div class="container intro-grid reveal">
+          <figure class="intro-image">
+            <img
+              src="images/about/interior.jpg"
+              alt="自然光灑落在咖啡館木桌與植物間"
+              loading="lazy"
+            />
+          </figure>
+          <div class="intro-copy">
+            <p class="eyebrow">ABOUT OUR COFFEE</p>
+            <h2>一份簡單，<br />卻值得細細品味的美好。</h2>
+            <p>
+              蓁人咖啡館希望透過一杯溫暖的咖啡，讓忙碌生活中的每個人，都能找到片刻的寧靜。
+            </p>
+            <a class="arrow-link" href="about.html"
+              >認識蓁人 <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="special-section section">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">TODAY'S SPECIAL</p>
+            <h2>今日推薦咖啡</h2>
+          </div>
+          <div class="product-grid">
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="images/coffee/latte.jpg"
+                  alt="暖心拿鐵示意照片"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <h3>暖心拿鐵</h3>
+                <p>濃郁咖啡與柔順奶香的溫暖組合。</p>
+                <div class="product-bottom">
+                  <strong>NT$130</strong
+                  ><button
+                    class="detail-button"
+                    type="button"
+                    data-product="latte"
+                    aria-haspopup="dialog"
+                  >
+                    查看詳情
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="images/coffee/americano.jpg"
+                  alt="經典美式咖啡示意照片"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <h3>經典美式</h3>
+                <p>以濃縮咖啡加入熱水，呈現乾淨而純粹的咖啡風味。</p>
+                <div class="product-bottom">
+                  <strong>NT$110</strong
+                  ><button
+                    class="detail-button"
+                    type="button"
+                    data-product="classic-americano"
+                    aria-haspopup="dialog"
+                  >
+                    查看詳情
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="images/coffee/pour-over.jpg"
+                  alt="莊園手沖咖啡示意照片"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <h3>莊園手沖咖啡</h3>
+                <p>以手沖方式細緻萃取，呈現咖啡豆獨特的產地風味。</p>
+                <div class="product-bottom">
+                  <strong>NT$160</strong
+                  ><button
+                    class="detail-button"
+                    type="button"
+                    data-product="estate-pour-over"
+                    aria-haspopup="dialog"
+                  >
+                    查看詳情
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="images/coffee/macchiato.jpg"
+                  alt="焦糖瑪奇朵示意照片"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <h3>焦糖瑪奇朵</h3>
+                <p>奶香、咖啡與焦糖交織的甜蜜風味。</p>
+                <div class="product-bottom">
+                  <strong>NT$150</strong
+                  ><button
+                    class="detail-button"
+                    type="button"
+                    data-product="caramel-macchiato"
+                    aria-haspopup="dialog"
+                  >
+                    查看詳情
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="centered-action">
+            <a class="button button-outline" href="coffee.html"
+              >探索完整咖啡菜單 <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="values-section section">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">WHY CHOOSE US</p>
+            <h2>三個理念，一杯好咖啡</h2>
+          </div>
+          <div class="value-grid">
+            <article class="value-card reveal">
+              <span class="value-number">01</span>
+              <div class="value-icon" aria-hidden="true">葉</div>
+              <h3>NATURAL｜自然</h3>
+              <p>感受生活中的自然與純粹，讓風味回到原本單純的樣子。</p>
+            </article>
+            <article class="value-card reveal">
+              <span class="value-number">02</span>
+              <div class="value-icon" aria-hidden="true">豆</div>
+              <h3>QUALITY｜品質</h3>
+              <p>重視每一顆咖啡豆，珍惜產地、品種與每一次烘焙。</p>
+            </article>
+            <article class="value-card reveal">
+              <span class="value-number">03</span>
+              <div class="value-icon" aria-hidden="true">手</div>
+              <h3>HANDMADE｜手作</h3>
+              <p>用心調整水溫與萃取，為你完成每一杯剛好的咖啡。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="feature-section section">
+        <div class="container feature-grid reveal">
+          <div class="feature-image-wrap">
+            <img
+              src="images/coffee/coffee.jpg"
+              alt="手沖咖啡器具與咖啡杯"
+              loading="lazy"
+            /><span class="image-caption">HANDCRAFTED DAILY</span>
+          </div>
+          <div class="feature-copy">
+            <p class="eyebrow">FROM BEAN TO CUP</p>
+            <h2>好咖啡，來自<br />被看見的每一步。</h2>
+            <p>
+              從香氣明亮的產地到杯中層次，我們以耐心與細節，保存咖啡最真實的一面。
+            </p>
+            <a class="button button-outline" href="coffee.html"
+              >探索咖啡飲品 <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="visit-section">
+        <div class="container visit-inner reveal">
+          <p class="eyebrow">COME &amp; SLOW DOWN</p>
+          <h2>今天，為自己泡一杯好時間。</h2>
+          <a class="button button-light" href="about.html"
+            >走進蓁人 <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html"
+            ><span class="brand-mark" aria-hidden="true"
+              ><svg class="brand-svg" viewBox="0 0 44 44">
+                <path
+                  d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"
+                />
+                <path
+                  d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"
+                /></svg></span
+            ><span class="brand-copy"
+              ><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span
+            ></a
+          >
+          <p>一杯咖啡，一段慢下來的時光。</p>
+          <address>店址、電話與營業資訊待更新</address>
+        </div>
+        <div class="footer-nav">
+          <p>EXPLORE</p>
+          <a href="index.html">01 首頁</a><a href="about.html">02 品牌故事</a
+          ><a href="coffee.html">03 咖啡飲品</a
+          ><a href="dessert.html">04 甜點輕食</a
+          ><a href="brewing.html">05 咖啡製作</a
+          ><a href="flavor.html">06 風味探索</a
+          ><a href="budget.html">07 預算配對</a>
+          <a href="contact.html">08 聯絡我們</a>
+        </div>
+        <div class="footer-social">
+          <p>FOLLOW</p>
+          <button type="button" data-social>Instagram（示意）</button
+          ><button type="button" data-social>Facebook（示意）</button
+          ><button type="button" data-social>LINE（示意）</button>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Copyright © 2026 ZHEN REN COFFEE</span
+        ><span>自然．品質．手作</span>
+      </div>
+    </footer>
+    <dialog
+      class="product-dialog"
+      data-product-dialog
+      aria-labelledby="dialog-title"
+    >
+      <button
+        class="dialog-close"
+        type="button"
+        data-dialog-close
+        aria-label="關閉商品詳情"
+      >
+        ×
+      </button>
+      <div class="dialog-layout">
+        <img data-dialog-image src="images/coffee/coffee.jpg" alt="" />
+        <div>
+          <p class="eyebrow" data-dialog-category></p>
+          <h2 id="dialog-title" data-dialog-title></h2>
+          <p class="dialog-price" data-dialog-price></p>
+          <p data-dialog-description></p>
+          <div class="dialog-tags" data-dialog-tags></div>
+        </div>
+      </div>
+    </dialog>
+    <div
+      class="toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      data-toast
+    >
+      <span data-toast-message>此頁面正在準備中</span>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

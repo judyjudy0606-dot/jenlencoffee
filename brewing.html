@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="從咖啡豆到完成沖煮，透過蓁人咖啡館的互動五步驟認識手沖咖啡。">
+  <title>咖啡製作 | 蓁人咖啡館 ZHEN REN COFFEE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="brewing-page">
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="蓁人咖啡館首頁"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html"><span>01</span>HOME 首頁</a><a class="nav-link" href="about.html"><span>02</span>ABOUT 品牌故事</a><a class="nav-link" href="coffee.html"><span>03</span>COFFEE 咖啡飲品</a><a class="nav-link" href="dessert.html"><span>04</span>DESSERT 甜點輕食</a>
+        <a class="nav-link is-active" href="brewing.html" aria-current="page"><span>05</span>BREWING 咖啡製作</a><a class="nav-link" href="flavor.html"><span>06</span>FLAVOR 風味探索</a><a class="nav-link" href="budget.html"><span>07</span>BUDGET 預算配對</a><a class="nav-link" href="contact.html"><span>08</span>CONTACT 聯絡我們</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="catalog-hero brewing-hero" aria-labelledby="brewing-title">
+      <div class="catalog-hero-shade"></div>
+      <div class="catalog-hero-copy intro-timeline"><p class="eyebrow timeline-item">THE ART OF BREWING</p><h1 class="timeline-item" id="brewing-title">一杯咖啡，<br><em>從細節開始</em></h1><p class="timeline-item">從挑選咖啡豆到細心沖煮，每一個步驟，都是風味誕生的開始。</p></div>
+      <div class="steam-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="brewing-intro-section section"><div class="container">
+      <div class="section-heading centered reveal"><p class="eyebrow">SMALL DETAILS, BETTER COFFEE</p><h2>好的咖啡，來自每一個細節</h2><p class="brewing-lead">一杯好喝的咖啡，並不是偶然。從咖啡豆的選擇、研磨粗細，到水溫與萃取時間，每一個細節都會影響最後的風味。</p></div>
+      <div class="brewing-principles">
+        <article class="principle-card reveal"><span class="principle-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 8C18 16 13 27 16 39c2 10 9 16 16 17 7-1 14-7 16-17C51 27 46 16 32 8Z"/><path d="M32 18v29M32 28c-6-1-10-5-12-10M32 35c6-1 10-5 12-10"/></svg></span><h3>精選咖啡豆</h3><p>了解咖啡豆的產地、品種與烘焙程度，找到適合自己的風味。</p></article>
+        <article class="principle-card reveal"><span class="principle-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="27" cy="27" r="15"/><path d="m38 38 15 15M21 27c0-4 3-7 7-7M47 13l5 5M49 10l5-5"/></svg></span><h3>細緻研磨</h3><p>依照沖煮方式調整研磨粗細，讓咖啡呈現適當的萃取表現。</p></article>
+        <article class="principle-card reveal"><span class="principle-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M19 11h25l-3 10H22zM24 21h16l7 31H18z"/><path d="M27 33h10M29 40h6M50 14c-4-4-4-7 0-10M54 23c-4-4-4-7 0-10"/></svg></span><h3>用心沖煮</h3><p>掌握水溫、水量與時間，讓咖啡香氣與口感自然展開。</p></article>
+      </div>
+    </div></section>
+
+    <section class="brewing-journey-section section" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">THE BREWING JOURNEY</p><h2 id="journey-title">探索手沖咖啡的五個步驟</h2><p>跟著步驟，一起感受一杯手沖咖啡慢慢完成的過程。</p></div>
+        <div class="brewing-explorer" data-brewing-explorer>
+          <div class="step-navigation" role="tablist" aria-label="手沖咖啡製作步驟">
+            <button type="button" class="step-tab is-active" id="step-tab-1" role="tab" aria-selected="true" aria-controls="brewing-panel" tabindex="0" data-step-index="0"><span>01</span><span>挑選咖啡豆</span></button>
+            <button type="button" class="step-tab" id="step-tab-2" role="tab" aria-selected="false" aria-controls="brewing-panel" tabindex="-1" data-step-index="1"><span>02</span><span>研磨咖啡豆</span></button>
+            <button type="button" class="step-tab" id="step-tab-3" role="tab" aria-selected="false" aria-controls="brewing-panel" tabindex="-1" data-step-index="2"><span>03</span><span>準備器具</span></button>
+            <button type="button" class="step-tab" id="step-tab-4" role="tab" aria-selected="false" aria-controls="brewing-panel" tabindex="-1" data-step-index="3"><span>04</span><span>注水萃取</span></button>
+            <button type="button" class="step-tab" id="step-tab-5" role="tab" aria-selected="false" aria-controls="brewing-panel" tabindex="-1" data-step-index="4"><span>05</span><span>完成品嚐</span></button>
+          </div>
+          <section class="brewing-panel" id="brewing-panel" role="tabpanel" aria-labelledby="step-tab-1" tabindex="0" aria-live="polite">
+            <div class="brewing-panel-image"><img src="images/brand/story.jpg" alt="新鮮咖啡豆與咖啡麻布袋示意照片" data-brewing-image></div>
+            <div class="brewing-panel-copy">
+              <p class="step-count" data-step-count>STEP 01 / 05</p><h3 data-step-title>精選咖啡豆</h3>
+              <p class="step-description" data-step-description>每一杯咖啡的風味，都從咖啡豆開始。選擇適合自己的豆子，決定了這杯咖啡的個性。</p>
+              <ul class="step-points" data-step-points><li>選擇喜歡的產地與風味。</li><li>留意咖啡豆的新鮮程度。</li><li>依照喜好的酸度與醇厚度挑選。</li></ul>
+              <div class="step-progress-copy"><span>製作進度</span><span data-step-progress-label>1 / 5</span></div>
+              <div class="step-progress-track" role="progressbar" aria-label="咖啡製作步驟進度" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" data-step-progress><span data-step-progress-bar></span></div>
+              <div class="step-controls"><button class="button button-outline" type="button" data-step-previous disabled>上一步</button><button class="button button-primary" type="button" data-step-next>下一步 <span aria-hidden="true">→</span></button></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="brew-tips-section section"><div class="container">
+      <div class="section-heading centered reveal"><p class="eyebrow">A FEW BREWING NOTES</p><h2>讓風味更好的幾個小細節</h2></div>
+      <div class="brew-tips-grid">
+        <article class="brew-tip-card reveal"><span aria-hidden="true">溫</span><h3>水溫</h3><p>水溫會影響萃取速度與風味表現，應依咖啡豆與沖煮方式調整。</p></article>
+        <article class="brew-tip-card reveal"><span aria-hidden="true">磨</span><h3>研磨粗細</h3><p>研磨越細，通常萃取速度越快；越粗則通常較慢，實際表現仍會受到其他條件影響。</p></article>
+        <article class="brew-tip-card reveal"><span aria-hidden="true">注</span><h3>注水方式</h3><p>穩定且均勻的注水，有助於咖啡粉均勻萃取。</p></article>
+        <article class="brew-tip-card reveal"><span aria-hidden="true">時</span><h3>沖煮時間</h3><p>沖煮時間會影響風味濃度與平衡，可依個人口味調整。</p></article>
+      </div>
+      <p class="brew-note">以上為入門參考，實際沖煮參數會依豆種、烘焙與器具調整，沒有適用所有咖啡的單一標準。</p>
+    </div></section>
+
+    <section class="visit-section"><div class="container visit-inner reveal"><p class="eyebrow">A JOURNEY IN EVERY CUP</p><h2>讓每一杯咖啡，都有自己的故事</h2><p>慢慢沖煮，細細品味，在日常裡找回屬於自己的咖啡時光。</p><a class="button button-light" href="flavor.html">探索咖啡風味 <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a><p>一杯咖啡，一段慢下來的時光。</p><address>店址、電話與營業資訊待更新</address></div>
+    <div class="footer-nav"><p>EXPLORE</p><a href="index.html">01 首頁</a><a href="about.html">02 品牌故事</a><a href="coffee.html">03 咖啡飲品</a><a href="dessert.html">04 甜點輕食</a><a href="brewing.html">05 咖啡製作</a><a href="flavor.html">06 風味探索</a><a href="budget.html">07 預算配對</a><a href="contact.html">08 聯絡我們</a></div><div class="footer-social"><p>FOLLOW</p><button type="button" data-social>Instagram（示意）</button><button type="button" data-social>Facebook（示意）</button><button type="button" data-social>LINE（示意）</button></div>
+  </div><div class="container footer-bottom"><span>Copyright © 2026 ZHEN REN COFFEE</span><span>自然．品質．手作</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast><span data-toast-message>此頁面正在準備中</span></div>
+  <script src="script.js"></script>
+</body>
+</html>

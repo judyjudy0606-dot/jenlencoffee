@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="透過蓁人咖啡館的互動風味探索，認識酸度、甜感、苦味與醇厚度，找到喜歡的咖啡方向。">
+  <title>風味探索 | 蓁人咖啡館 ZHEN REN COFFEE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="flavor-page">
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="蓁人咖啡館首頁"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html"><span>01</span>HOME 首頁</a><a class="nav-link" href="about.html"><span>02</span>ABOUT 品牌故事</a><a class="nav-link" href="coffee.html"><span>03</span>COFFEE 咖啡飲品</a><a class="nav-link" href="dessert.html"><span>04</span>DESSERT 甜點輕食</a>
+        <a class="nav-link" href="brewing.html"><span>05</span>BREWING 咖啡製作</a>        <a class="nav-link is-active" href="flavor.html" aria-current="page"><span>06</span>FLAVOR 風味探索</a><a class="nav-link" href="budget.html"><span>07</span>BUDGET 預算配對</a><a class="nav-link" href="contact.html"><span>08</span>CONTACT 聯絡我們</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="catalog-hero flavor-hero" aria-labelledby="flavor-title">
+      <div class="catalog-hero-shade"></div>
+      <div class="catalog-hero-copy intro-timeline"><p class="eyebrow timeline-item">EXPLORE COFFEE FLAVORS</p><h1 class="timeline-item" id="flavor-title">每一種風味，<br><em>都值得慢慢探索</em></h1><p class="timeline-item">花一點時間認識自己的喜好，找到最適合你的咖啡風味。</p></div>
+      <div class="flavor-orbit" aria-hidden="true"><span>花香</span><span>果香</span><span>堅果</span><span>可可</span><i></i></div>
+    </section>
+
+    <section class="flavor-notes-section section"><div class="container">
+      <div class="section-heading centered reveal"><p class="eyebrow">MORE THAN BITTER OR SOUR</p><h2>咖啡的風味，不只有苦與酸</h2><p class="flavor-lead">咖啡的風味就像一段旅程，可能帶有花香、果香、堅果香，也可能呈現巧克力般的醇厚。每一種風味，都有自己的特色。</p></div>
+      <div class="flavor-notes-grid">
+        <article class="flavor-note-card reveal"><img src="images/coffee/pour-over.jpg" alt="花果風味咖啡示意照片" loading="lazy"><div><span class="flavor-note-en">ACIDITY</span><h3>酸度</h3><p>明亮而活潑的酸質，可能讓人聯想到柑橘、莓果或清新的水果。</p></div></article>
+        <article class="flavor-note-card reveal"><img src="images/brand/story.jpg" alt="溫暖咖啡香氣與柔和甜感示意照片" loading="lazy"><div><span class="flavor-note-en">SWEETNESS</span><h3>甜感</h3><p>自然的甜感，可能帶有蜂蜜、焦糖或熟成果實般的柔和印象。</p></div></article>
+        <article class="flavor-note-card reveal"><img src="images/coffee/coffee.jpg" alt="烘焙咖啡豆與深色咖啡示意照片" loading="lazy"><div><span class="flavor-note-en">BITTERNESS</span><h3>苦味</h3><p>適度的苦韻能帶來深度，常讓人聯想到黑巧克力或烘焙香氣。</p></div></article>
+        <article class="flavor-note-card reveal"><img src="images/coffee/latte.jpg" alt="咖啡液體與奶泡口感示意照片" loading="lazy"><div><span class="flavor-note-en">BODY</span><h3>醇厚度</h3><p>從輕盈清爽到濃郁厚實，不同的口感會帶來不同的品嚐感受。</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="flavor-explorer-section section" aria-labelledby="explorer-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">FIND YOUR COFFEE PROFILE</p><h2 id="explorer-title">你的咖啡風味偏好</h2><p>選擇你喜歡的味道與口感，探索最接近自己喜好的咖啡風格。</p></div>
+        <form class="flavor-quiz" data-flavor-quiz novalidate>
+          <fieldset class="flavor-question" data-flavor-group>
+            <legend><span>01</span>你喜歡什麼樣的酸度？</legend>
+            <div class="flavor-options">
+              <label class="flavor-choice"><input type="radio" name="acidity" value="1"><span class="flavor-choice-face"><b>低酸</b><small>柔和溫順</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="acidity" value="2"><span class="flavor-choice-face"><b>中酸</b><small>清爽平衡</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="acidity" value="3"><span class="flavor-choice-face"><b>高酸</b><small>明亮活潑</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="flavor-question" data-flavor-group>
+            <legend><span>02</span>你喜歡什麼樣的甜感？</legend>
+            <div class="flavor-options">
+              <label class="flavor-choice"><input type="radio" name="sweetness" value="1"><span class="flavor-choice-face"><b>低甜</b><small>乾淨純粹</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="sweetness" value="2"><span class="flavor-choice-face"><b>中甜</b><small>自然柔和</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="sweetness" value="3"><span class="flavor-choice-face"><b>高甜</b><small>圓潤香甜</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="flavor-question" data-flavor-group>
+            <legend><span>03</span>你能接受多少苦味？</legend>
+            <div class="flavor-options">
+              <label class="flavor-choice"><input type="radio" name="bitterness" value="1"><span class="flavor-choice-face"><b>低苦</b><small>清爽順口</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="bitterness" value="2"><span class="flavor-choice-face"><b>中苦</b><small>平衡醇香</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="bitterness" value="3"><span class="flavor-choice-face"><b>高苦</b><small>濃郁深沉</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="flavor-question" data-flavor-group>
+            <legend><span>04</span>你喜歡什麼樣的口感？</legend>
+            <div class="flavor-options">
+              <label class="flavor-choice"><input type="radio" name="body" value="1"><span class="flavor-choice-face"><b>輕盈</b><small>清爽細緻</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="body" value="2"><span class="flavor-choice-face"><b>中等</b><small>圓潤平衡</small></span></label>
+              <label class="flavor-choice"><input type="radio" name="body" value="3"><span class="flavor-choice-face"><b>厚實</b><small>飽滿濃郁</small></span></label>
+            </div>
+          </fieldset>
+          <div class="flavor-quiz-actions"><p class="flavor-form-message" data-flavor-message role="status" aria-live="polite">請完成四組偏好選擇，再探索你的咖啡風味。</p><button class="button button-primary" type="submit">探索我的風味 <span aria-hidden="true">→</span></button></div>
+        </form>
+
+        <section class="flavor-result" data-flavor-result aria-labelledby="result-title" aria-live="polite" hidden>
+          <div class="result-heading"><p class="eyebrow">YOUR COFFEE PROFILE</p><h3 id="result-title" data-result-title></h3><p data-result-description></p></div>
+          <div class="result-overview">
+            <div class="radar-wrap">
+              <svg class="flavor-radar" viewBox="0 0 300 300" role="img" aria-labelledby="radar-title radar-desc" data-radar>
+                <title id="radar-title">咖啡風味偏好雷達圖</title><desc id="radar-desc" data-radar-description>顯示酸度、甜感、苦味與醇厚度的偏好等級。</desc>
+                <polygon class="radar-grid" points="150,120 180,150 150,180 120,150"/><polygon class="radar-grid" points="150,90 210,150 150,210 90,150"/><polygon class="radar-grid" points="150,60 240,150 150,240 60,150"/>
+                <line class="radar-axis" x1="150" y1="150" x2="150" y2="60"/><line class="radar-axis" x1="150" y1="150" x2="240" y2="150"/><line class="radar-axis" x1="150" y1="150" x2="150" y2="240"/><line class="radar-axis" x1="150" y1="150" x2="60" y2="150"/>
+                <polygon class="radar-shape" points="150,90 210,150 150,210 90,150" data-radar-shape/>
+                <circle class="radar-point" cx="150" cy="90" r="4" data-radar-point="0"/><circle class="radar-point" cx="210" cy="150" r="4" data-radar-point="1"/><circle class="radar-point" cx="150" cy="210" r="4" data-radar-point="2"/><circle class="radar-point" cx="90" cy="150" r="4" data-radar-point="3"/>
+                <text class="radar-label" x="150" y="34" text-anchor="middle">酸度</text><text class="radar-label" x="267" y="154">甜感</text><text class="radar-label" x="150" y="276" text-anchor="middle">苦味</text><text class="radar-label" x="33" y="154" text-anchor="middle">醇厚度</text>
+              </svg>
+            </div>
+            <dl class="result-preferences"><div><dt>酸度</dt><dd data-result-acidity></dd></div><div><dt>甜感</dt><dd data-result-sweetness></dd></div><div><dt>苦味</dt><dd data-result-bitterness></dd></div><div><dt>醇厚度</dt><dd data-result-body></dd></div></dl>
+          </div>
+          <div class="result-recommendation"><h4>可以試試這些咖啡方向</h4><p data-result-direction></p><div class="recommended-products" data-recommended-products></div></div>
+          <p class="flavor-disclaimer">這是依照你選擇產生的咖啡喜好探索結果，僅供風味參考，並非專業測驗或診斷。</p>
+          <button class="button button-outline result-reset" type="button" data-flavor-reset>重新探索</button>
+        </section>
+      </div>
+    </section>
+
+    <section class="flavor-knowledge-section section"><div class="container">
+      <div class="section-heading centered reveal"><p class="eyebrow">A LITTLE MORE ABOUT COFFEE</p><h2>從一杯咖啡，認識更多風味</h2></div>
+      <div class="flavor-knowledge-grid">
+        <article class="flavor-knowledge-card reveal"><img src="images/about/interior.jpg" alt="咖啡館自然光與生活風格示意照片" loading="lazy"><div><h3>產地與風味</h3><p>不同產區的環境、品種與處理方式，都可能影響咖啡的風味表現。</p></div></article>
+        <article class="flavor-knowledge-card reveal"><img src="images/brand/story.jpg" alt="咖啡沖煮器具與咖啡豆示意照片" loading="lazy"><div><h3>烘焙與香氣</h3><p>烘焙程度會影響咖啡的香氣、酸質、苦韻與口感。</p></div></article>
+        <article class="flavor-knowledge-card reveal"><img src="images/coffee/pour-over.jpg" alt="以手沖方式品嚐咖啡示意照片" loading="lazy"><div><h3>品嚐與感受</h3><p>同一款咖啡在不同溫度下，可能呈現不同的香氣與風味感受。</p></div></article>
+      </div>
+    </div></section>
+    <section class="visit-section"><div class="container visit-inner reveal"><p class="eyebrow">YOUR TASTE, YOUR MOMENT</p><h2>找到喜歡的風味，開始你的咖啡時光</h2><p>每個人都有自己的咖啡喜好，從今天開始，慢慢探索屬於你的味道。</p><a class="button button-light" href="coffee.html">看看咖啡飲品 <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg class="brand-svg" viewBox="0 0 44 44"><path d="M22 6C12.5 11.2 8.2 18.3 9.7 26.2c1.4 7.4 7 11.8 12.3 11.8s10.9-4.4 12.3-11.8C35.8 18.3 31.5 11.2 22 6Z"/><path d="M22 13v18M22 20c-4.2-.7-7-3.1-8.4-7.2M22 24c4.2-.7 7-3.1 8.4-7.2"/></svg></span><span class="brand-copy"><strong>蓁人咖啡館</strong><span>ZHEN REN COFFEE</span></span></a><p>一杯咖啡，一段慢下來的時光。</p><address>店址、電話與營業資訊待更新</address></div>
+    <div class="footer-nav"><p>EXPLORE</p><a href="index.html">01 首頁</a><a href="about.html">02 品牌故事</a><a href="coffee.html">03 咖啡飲品</a><a href="dessert.html">04 甜點輕食</a><a href="brewing.html">05 咖啡製作</a><a href="flavor.html">06 風味探索</a><a href="budget.html">07 預算配對</a><a href="contact.html">08 聯絡我們</a></div><div class="footer-social"><p>FOLLOW</p><button type="button" data-social>Instagram（示意）</button><button type="button" data-social>Facebook（示意）</button><button type="button" data-social>LINE（示意）</button></div>
+  </div><div class="container footer-bottom"><span>Copyright © 2026 ZHEN REN COFFEE</span><span>自然．品質．手作</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast><span data-toast-message>此頁面正在準備中</span></div>
+  <script src="script.js"></script>
+</body>
+</html>
